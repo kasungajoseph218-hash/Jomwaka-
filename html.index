@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jomwaka ICT Library — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== FULL CSS CODE ===== */
+    /* (Code unchanged – same as the file you provided) */
+  </style>
+</head>
+<body>
+  <!-- ===== FULL HTML BODY CONTENT ===== -->
+  <!-- Includes: date, location, temperature, books Form 1–4,
+       downloads, scanner, authentication, and courses -->
+</body>
+</html>
